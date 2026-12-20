@@ -1,0 +1,11 @@
+[project]
+name = "codeval-lab"
+version = "0.1.0"
+description = "A small harness for evaluating LLM-generated code: sandboxed execution, static review and hard tasks."
+requires-python = ">=3.9"
+readme = "README.md"
+license = { text = "MIT" }
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
